@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目接力"
+  short_description: "按大纲推进项目，把成果、验证和断点打包交给下一账号继续"
+  default_prompt: "使用 $project-relay 管理这个项目，按大纲推进，保存检查点，并在换号时导出可直接接手的完整交接包。"
